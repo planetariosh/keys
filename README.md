@@ -63,7 +63,3 @@ GPG keys are loaded by shelling out to `gpg --with-colons` and parsing the
 output. SSH keys are read from `~/.ssh/*.pub` (certificates and non-`.pub`
 files are skipped). Both `gpg` and `ssh-keygen` must be available on `PATH`
 at runtime — almost always already the case on Linux and macOS.
-
-## Version
-
-Current Version 0.6.3
