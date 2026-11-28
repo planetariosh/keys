@@ -5,17 +5,17 @@
 One-liner:
 
 ```
-curl -fsSL https://raw.githubusercontent.com/kalmbach/keys/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/planetariosh/keys/main/install.sh | bash
 ```
 
 The script checks for the Go toolchain, warns if `gpg` or `ssh-keygen` are
-missing, and runs `go install github.com/kalmbach/keys@latest`. A Go toolchain
+missing, and runs `go install planetario.sh/keys@latest`. A Go toolchain
 is required; install one from https://go.dev/dl/ first.
 
 Prefer to do it by hand:
 
 ```
-go install github.com/kalmbach/keys@latest
+go install planetario.sh/keys@latest
 ```
 
 The binary lands in `$(go env GOPATH)/bin` — make sure that directory is on

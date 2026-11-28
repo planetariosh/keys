@@ -1,4 +1,4 @@
-module github.com/kalmbach/keys
+module planetario.sh/keys
 
 go 1.26.1
 

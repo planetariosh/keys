@@ -8,7 +8,7 @@ import (
 	tea "charm.land/bubbletea/v2"
 )
 
-const version = "0.6.3"
+const version = "0.7.0"
 
 func main() {
 	var showVersion bool

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-MODULE="github.com/kalmbach/keys"
+MODULE="planetario.sh/keys"
 
 if [ -t 1 ] && command -v tput >/dev/null 2>&1; then
   tred=$(tput setaf 1 2>/dev/null)
